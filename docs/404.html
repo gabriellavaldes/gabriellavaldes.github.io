@@ -5,16 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
     <script>
       try {
-        document.documentElement.classList.toggle("dark", localStorage.getItem("portfolio-theme") === "dark");
+        document.documentElement.classList.toggle("dark", localStorage.getItem("portfolio-theme") !== "light");
       } catch {
-        // Keep the default light theme if storage is unavailable.
+        // Dark is the default, including when storage is unavailable.
+        document.documentElement.classList.add("dark");
       }
     </script>
+
+    <title>Gab Valdes</title>
+    <meta name="description" content="Gab Valdes makes small, thoughtful products. Get in touch or browse her projects." />
 
     <meta property="og:title" content="Gab Valdes" />
     <meta property="og:description" content="Personal site for Gab Valdes — get in touch and explore projects, including Cinema Club." />
     <meta property="og:type" content="website" />
-    <link rel="icon" type="image/png" href="./favicon.png" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="preconnect" href="https://cinema-club.gabvaldes.com" />
     <link rel="preconnect" href="https://travel-map-embed.replit.app" />
     <link rel="preconnect" href="https://acrylate-checker.gabvaldes.com" />
@@ -24,8 +28,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CPgg1SEc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BCX_Lr0b.css">
+    <script type="module" crossorigin src="/assets/index-CmDrWWg2.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BnSiBS1z.css">
   </head>
   <body>
     <div id="root"></div>
